@@ -1,1 +1,4 @@
+<<<<<<< HEAD
 HELLO ´S desde branch master
+
+HOLA ESTO ES UN TEXTO DESDE LA RAMA
